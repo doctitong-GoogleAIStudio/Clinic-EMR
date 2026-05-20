@@ -1,0 +1,10 @@
+Keep this file and signing.keystore in a safe place. You'll need these files if you want to upload future versions of your PWA to the Google Play Store.
+
+Key store file: signing.keystore
+Key store password: JyogELcB0W2B
+Key alias: my-key-alias
+Key password: JyogELcB0W2B
+Signer's full name: Clinic EMR Admin
+Signer's organization: Private Clinic EMR
+Signer's organizational unit: Engineering
+Signer's country code: US

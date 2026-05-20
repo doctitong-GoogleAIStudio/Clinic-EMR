@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "host.emergent.visit_notes_1_r_1772724164.twa",
+        "sha256_cert_fingerprints": ["74:D6:B4:EA:F6:5F:3F:1B:AF:4D:55:DB:9A:66:D2:2D:E7:58:9E:D1:D1:45:45:4E:E9:19:A0:0C:FF:BC:77:5D"]
+      }
+    }]
